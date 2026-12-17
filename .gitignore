@@ -27,3 +27,24 @@ output/
 /received/
 .tg-language
 .tg-language-*
+
+# 本機環境、私鑰與認證檔
+.env*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+id_ecdsa_sk
+id_ed25519_sk
+credentials*.json
+!credentials*.example.json
+secrets.toml
+token.json
+.my.cnf
